@@ -165,6 +165,10 @@ record in catching issues in code review or automated testing.
   Best Practices. A brief discussion of where the project is at
   with respect to CII best practices and what it would need to
   achieve the badge.
+* OSPS Baseline. If assessed, record the baseline version, maturity level, and
+  links to evidence or gaps for the controls evaluated.
+* Security Insights. If available, link the version of the project's Security
+  Insights file used for this assessment.
 * Case Studies. Provide context for reviewers by detailing 2-3 scenarios of
   real-world use cases.
 * Related Projects / Vendors. Reflect on times prospective users have asked
