@@ -22,6 +22,12 @@ Discuss the project's alignment with [OpenSSF Best Practices](https://openssf.or
 
 [+ Check OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/)
 
+## OSPS Baseline and Security Insights
+
+If you assessed the project against the [Open Source Project Security Baseline](https://baseline.openssf.org/), record the baseline version and maturity level. Link to evidence for the controls you evaluated and identify any gaps.
+
+If the project publishes a [Security Insights](https://github.com/ossf/security-insights) file, link to the revision used for the assessment. Reviewers can use this machine-readable inventory to locate the project's security policy, release practices, and other supporting information.
+
 ## Case Studies
 
 Provide real-world examples of how the project has been used. These scenarios help reviewers understand security considerations in practical applications.
